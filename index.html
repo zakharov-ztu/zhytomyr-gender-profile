@@ -148,7 +148,7 @@ h3,h4,.card h3,.cols3 .card h4{font-family:var(--serif);font-size:18px;font-weig
 .kpi .l,.leg,.ctrl label,.note,.caveat,.badge,.ref{font-size:12px}
 .sub,.lead,.insight,.tip,table,.ctrl b,.kpi .d,.card .note{font-size:14px}
 .ctrl b{font-weight:600}
-svg text{font-family:var(--sans)!important;font-size:12px!important;font-weight:400!important;font-style:normal!important}
+svg text{font-family:var(--sans)!important;font-size:12px!important;font-style:normal!important}
 svg text[style*="font-weight:600"]{font-weight:600!important}
 b,strong,th{font-weight:600}
 *{font-style:normal}
@@ -189,8 +189,6 @@ footer{color:var(--mut);font-size:12px;padding:0 28px 30px;max-width:1280px;marg
 </div>
 <div class="hd">
 <h1>Гендерний профіль Житомира: історія, аналітика, прогноз</h1>
-<div class="sub">Дані витягнуто з шести збірників «Гендерний профіль Житомира» (видання 2021–2026 рр., стан на 1 січня відповідного року; джерела — Головне управління статистики в Житомирській області, департаменти та управління Житомирської міської ради). Змінюйте показник, метод і горизонт прогнозу.</div>
-<span class="badge">Аналітична розробка в стилі айдентики міста · не є офіційним ресурсом міської ради</span>
 </div>
 </header>
 <nav id="nav"></nav>
@@ -198,28 +196,28 @@ footer{color:var(--mut);font-size:12px;padding:0 28px 30px;max-width:1280px;marg
 
 <section id="s-story"><div class="bar"><b>Для кого читати:</b>
 <span class="seg"><span class="chip on" data-r="res">Мешканець</span><span class="chip" data-r="dep">Депутат / управлінець</span><span class="chip" data-r="exp">Аналітик</span></span>
-<span class="sub" id="rolehint">Короткі підписи й один головний висновок на розділ.</span></div>
+<span class="sub" id="rolehint"></span></div>
 
 <div class="step"><div class="num">1</div><div>
-<h2>П'ять років на одному графіку</h2><p class="lead">Три показники, вирівняні за роком, з виділеною смугою «зараз» (2026). Наведіть курсор, щоб побачити значення в усіх доріжках одночасно.</p>
-<div class="card"><div id="tl"></div><div class="det">Вирівнювання за часом дає змогу побачити, що спад дитсадків (−37%) випереджає спад шкіл (−7% від піка): хвиля народжуваності вже в початковій школі через 3–6 років. Прогноз показано пунктиром зі смугою 80% інтервалу.</div></div></div></div>
+<h2>П'ять років на одному графіку</h2>
+<div class="card"><div id="tl"></div></div></div></div>
 
 <div class="step"><div class="num">2</div><div>
 <h2>Хто звертається по допомогу: стать як вісь</h2><p class="lead">Кожна бульбашка — категорія отримувачів соціальних послуг (2025). Горизонталь — частка жінок, розмір — кількість людей.</p>
 <div class="card"><div id="bub"></div><div class="det">Джерело: «Інформація про отримувачів соціальних послуг у 2025 році» та дані міського центру соціальних служб (видання 2026). Категорії можуть перетинатися.</div></div></div></div>
 
 <div class="step"><div class="num">3</div><div>
-<h2>Скільки дітей шкільного віку буде у 2034 році?</h2><p class="lead">Кожна крива — один сценарій народжуваності (від −15% до +10% на рік). Праворуч розподіл підсумків і ключове число для рішень про мережу шкіл.</p>
+<h2>Скільки дітей шкільного віку буде у 2034 році?</h2>
 <div class="card"><div class="ctl">Міграція (збереження когорти): <input type="range" id="fanRet" min="94" max="101" step=".5" value="100"> <b id="fanRetV"></b></div>
-<div class="two"><div id="fan"></div><div id="fanTxt"></div></div><div class="det">Проєкція від піраміди Держстату на 1.1.2022: когорта віком a через k років має вік a+k; нові когорти — за сценарієм. Не враховує повернення чи нову хвилю міграції.</div></div></div></div>
+<div class="two"><div id="fan"></div><div id="fanTxt"></div></div></div></div></div>
 
 <div class="step"><div class="num">4</div><div>
-<h2>Хто такі 17 765 внутрішньо переміщених осіб</h2><p class="lead">Один кубик = 100 осіб. Висота й площа блоку відповідають кількості; червоний/синій розподіл усередині — жінки й чоловіки.</p>
+<h2>Хто такі 17 765 внутрішньо переміщених осіб</h2>
 <div class="card"><div id="iso"></div><div class="det">Джерело: «Інформація про осіб з числа ВПО, зареєстрованих у Житомирській міській ТГ», 01.01.2026. «Особи з інвалідністю» (985) подано окремим блоком, щоб сума збігалася з 17 765.</div></div></div></div>
 
 <div class="step"><div class="num">5</div><div>
 <h2>Частка жінок майже не змінилась; помітний зсув — серед ВПО та вчителів</h2>
-<p class="lead">Частка жінок, % · 2023 (горизонталь) і 2026 (вертикаль) · розмір кола — кількість людей</p>
+
 <div class="card" style="position:relative"><div id="eco"></div>
 <div class="sub" style="font-style:normal;font-size:12px;margin-top:6px">Джерела: Гендерний профіль Житомира, видання 2023–2026 (департамент освіти, секретаріат міської ради, департамент соціальної політики); розрахунки автора</div></div></div></div>
 </section>
@@ -295,7 +293,6 @@ footer{color:var(--mut);font-size:12px;padding:0 28px 30px;max-width:1280px;marg
 </section>
 
 <section id="s-fc">
- <div class="insight">Конструктор прогнозу: виберіть показник, метод і горизонт. Ряди короткі (4–6 точок), тому інтервали довірливості широкі — це чесна оцінка невизначеності, а не недолік методу. Прогноз — орієнтир для планування, не обіцянка.</div>
  <div class="card">
   <div class="ctrl">
    <label>Показник<span class="field"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#888" stroke-width="1.6"><circle cx="7" cy="7" r="5"/><path d="M11 11l4 4"/></svg><input id="fcSearch" placeholder="Пошук показника…"></span><select id="fcInd"></select></label>
@@ -318,14 +315,7 @@ footer{color:var(--mut);font-size:12px;padding:0 28px 30px;max-width:1280px;marg
 </section>
 
 </main>
-<footer>
-<h3>Джерела та методика</h3>
-<p><b>Дані.</b> Збірники «Гендерний профіль Житомира» (видання 2021–2026 рр., стан на 1 січня відповідного року), підготовлені за даними Головного управління статистики в Житомирській області, департаментів та управлінь Житомирської міської ради. Показники з PDF внесено вручну й вибірково звірено з першоджерелом.</p>
-<p><b>Обмеження даних.</b> (1) Таблиці видання 2024 р. розпізнано зі скану, суми перевірено візуально. (2) У виданні 2025 р. рядок «технічний персонал ЗДО» має очевидну помилку, тому не використовується. (3) Чисельність населення 2021–2022 рр. — оцінка Держстату, а 2025–2026 рр. — реєстр територіальної громади (зареєстровані особи): це різні бази, їх не зіставляють в одному ряду; за 2023–2024 рр. даних немає (воєнний стан). (4) Категорії соціальних допомог і послуг змінювались, тому показано лише безпосередньо порівнянні ряди. (5) Показники ВПО — зареєстровані в громаді, а не фактично присутні.</p>
-<p><b>Прогноз.</b> Ряди короткі (4–6 точок), тому прогнозні інтервали широкі: це оцінка невизначеності, а не недолік методу. Лінійний тренд (МНК) і затухаючий тренд (Holt) дають 80% прогнозні інтервали за залишками моделі; демографічна проєкція — когортна, зі сценарієм народжуваності та міграції (слайдери). Прогноз — орієнтир для планування, а не обіцянка.</p>
-<p><b>Оформлення.</b> Логотип і палітра за мотивами презентації логотипу міста Житомира (Doris Advertising, Behance). Шрифти Source Serif 4 та IBM Plex Sans (SIL Open Font License) вбудовано в сторінку. Це аналітична розробка в стилі айдентики міста; <b>не є офіційним ресурсом міської ради</b>.</p>
-<p>Дані оновлюються з виходом нового видання збірника.</p>
-</footer>
+<footer><p>Джерело: збірники «Гендерний профіль Житомира», видання 2021–2026 рр. (Головне управління статистики в Житомирській області, департаменти та управління Житомирської міської ради).</p></footer>
 <div class="tip" id="tip"></div>
 
 <script>
@@ -760,31 +750,59 @@ function holt(ys,h,phi=.85){let l=ys[0],t=ys[1]-ys[0];const er=[];for(let i=1;i<
  const b23=bs(2023),b26=bs(2026);
  const D=[['Вчителі шкіл','Освіта',100*2173/2427,100*2163/2569,2569],['Вихователі','Освіта',100*1180/1192,100*1175/1183,1183],['Учениці шкіл','Освіта',100*16422/32882,100*14981/30468,30468],['Діти в садках','Освіта',100*4554/9548,100*3669/7300,7300],['Позашкілля (діти)','Освіта',100*2783/5170,100*3037/5316,5316],['Депутати міської ради','Влада',100*17/42,100*16/40,40],['Наглядові ради','Влада',b23[0],b26[0],b26[1]],['ВПО','Соцзахист',100*7615/11953,100*10083/17765,17765]];
  const col={'Освіта':'#3f5f9e','Влада':'#a3414b','Соцзахист':'#3d9396'};
- const W=760,H=470,P={l:50,r:200,t:10,b:44},lo=35,hi=100;
- const X=v=>P.l+(v-lo)/(hi-lo)*(W-P.l-P.r),Y=v=>P.t+(1-(v-lo)/(hi-lo))*(H-P.t-P.b),R=n=>4+Math.sqrt(n)*.16;
- let s=`<svg viewBox="0 0 ${W} ${H}" style="font-family:var(--sans)">`;
- s+=`<polygon points="${X(lo)},${Y(lo)} ${X(hi)},${Y(hi)} ${X(lo)},${Y(hi)}" fill="#e3ecf1"/>`;
- [40,60,80,100].forEach(v=>s+=`<line x1="${P.l}" x2="${W-P.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#9db6c6" stroke-width="1"/><text x="${P.l-8}" y="${Y(v)+4}" text-anchor="end" style="font-style:normal;font-weight:600;fill:#1f2540">${v}</text>`);
- [40,60,80,100].forEach(v=>s+=`<text x="${X(v)}" y="${H-24}" text-anchor="middle" style="font-style:normal;font-weight:600;fill:#1f2540">${v}</text>`);
- s+=`<line x1="${X(lo)}" y1="${Y(lo)}" x2="${X(hi)}" y2="${Y(hi)}" stroke="#1f2540" stroke-dasharray="7 5" stroke-width="1.4"/>`;
- s+=`<text x="${X(42)}" y="${Y(97)}" style="font-style:normal;font-weight:600;fill:#6a8aa0;font-size:14px;letter-spacing:.04em">ЖІНОК СТАЄ БІЛЬШЕ</text><text x="${X(78)}" y="${Y(41)}" text-anchor="middle" style="font-style:normal;font-weight:600;fill:#6a8aa0;font-size:14px">ЖІНОК СТАЄ</text><text x="${X(78)}" y="${Y(41)+17}" text-anchor="middle" style="font-style:normal;font-weight:600;fill:#6a8aa0;font-size:14px">МЕНШЕ</text>`;
- s+=`<text x="${(P.l+W-P.r)/2}" y="${H-4}" text-anchor="middle" style="font-style:normal;font-weight:600;fill:#1f2540;font-size:12px">2023</text><text transform="translate(12,${(P.t+H-P.b)/2}) rotate(-90)" text-anchor="middle" style="font-style:normal;font-weight:600;fill:#1f2540;font-size:12px">2026</text>`;
- D.slice().sort((a,b)=>b[4]-a[4]).forEach((d,i)=>{s+=`<circle data-i="${D.indexOf(d)}" cx="${X(d[2])}" cy="${Y(d[3])}" r="${R(d[4])}" fill="${col[d[1]]}" fill-opacity=".55" stroke="${col[d[1]]}" stroke-width="1.4"/>`});
- const lab={0:[-12,-10,'end'],1:[-12,18,'end'],2:[36,52,'start'],3:[-14,-8,'end'],4:[-10,-14,'end'],5:[12,18,'start'],6:[12,-10,'start'],7:[30,-14,'start']};
- D.forEach((d,i)=>{const [dx,dy,an]=lab[i];s+=`<text x="${X(d[2])+dx}" y="${Y(d[3])+dy}" text-anchor="${an}" style="font-style:normal;font-size:12px;fill:#1f2540;font-weight:600">${d[0]} (${d[2].toFixed(0)}→${d[3].toFixed(0)}%)</text>`});
- // легенда розміру
- const lx=W-175,ly=34;s+=`<text x="${lx}" y="${ly}" style="font-style:normal;font-size:12px;fill:#1f2540">Кількість людей</text>`;
- [[20000,'20 000'],[5000,'5 000'],[500,'500']].forEach(([n,t],k)=>{const r=R(n),cy=ly+48-r+ (k?0:0);s+=`<circle cx="${lx+30}" cy="${ly+62-r}" r="${r}" fill="none" stroke="#1f2540"/><line x1="${lx+30}" x2="${lx+80}" y1="${ly+62-2*r}" y2="${ly+62-2*r}" stroke="#1f2540" stroke-width=".7"/><text x="${lx+84}" y="${ly+66-2*r}" style="font-style:normal;font-size:12px;fill:#1f2540">${t}</text>`});
- // сектори
- s+=`<text x="${lx}" y="${ly+120}" style="font-style:normal;font-weight:600;font-size:14px;fill:#1f2540">Сфери</text>`;
- Object.entries(col).forEach(([k,v],j)=>s+=`<circle cx="${lx+8}" cy="${ly+140+j*24}" r="8" fill="${v}" fill-opacity=".55" stroke="${v}" stroke-width="1.4"/><text x="${lx+24}" y="${ly+145+j*24}" style="font-style:normal;font-size:14px;fill:#1f2540">${k}</text>`);
- s+='</svg>';document.getElementById('eco').innerHTML=s;
- document.querySelectorAll('#eco circle[data-i]').forEach(e=>{const d=D[+e.dataset.i];e.onmousemove=ev=>showTip(ev,`<b>${d[0]}</b><br>2023: ${d[2].toFixed(1)}% · 2026: ${d[3].toFixed(1)}%<br>Зміна: ${(d[3]-d[2]>0?'+':'')+(d[3]-d[2]).toFixed(1)} п.п.<br>Людей: ${fmt(d[4])}`);e.onmouseleave=hide});
+ const draw=()=>{
+  const box=document.getElementById('eco');const W=Math.max(320,Math.min(box.clientWidth||760,1100));
+  const wide=W>=640,H=wide?440:380,P={l:56,r:wide?190:16,t:12,b:40},lo=35,hi=100;
+  const X=v=>P.l+(v-lo)/(hi-lo)*(W-P.l-P.r),Y=v=>P.t+(1-(v-lo)/(hi-lo))*(H-P.t-P.b),R=n=>4+Math.sqrt(n)*(wide?.16:.11);
+  const TX=`font-size:12px;font-weight:400;fill:var(--mut)`;
+  let s='';
+  const mixc=dv=>{const u=Math.max(0,Math.min(1,(dv+4)/8));const a=[58,75,134],m=[205,200,208],b=[163,61,78];const c=u<.5?a.map((v,i)=>v+(m[i]-v)*u*2):m.map((v,i)=>v+(b[i]-v)*(u-.5)*2);return `rgb(${c.map(Math.round)})`};
+  s+=`<polygon points="${X(lo)},${Y(lo)} ${X(hi)},${Y(hi)} ${X(lo)},${Y(hi)}" fill="#a33d4e" opacity=".06"/><polygon points="${X(lo)},${Y(lo)} ${X(hi)},${Y(hi)} ${X(hi)},${Y(lo)}" fill="#3a4b86" opacity=".07"/>`;
+  [40,60,80,100].forEach(v=>s+=`<line x1="${P.l}" x2="${W-P.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#d3d9e1" stroke-width="1" stroke-dasharray="2 3"/><text x="${P.l-8}" y="${Y(v)+4}" text-anchor="end" style="${TX}">${v}%</text>`);
+  [40,60,80,100].forEach(v=>s+=`<text x="${X(v)}" y="${H-P.b+18}" text-anchor="middle" style="${TX}">${v}%</text>`);
+  s+=`<line x1="${X(lo)}" y1="${Y(lo)}" x2="${X(hi)}" y2="${Y(hi)}" stroke="#8d93a3" stroke-dasharray="3 4" stroke-width="1"/>`;
+  s+=`<text x="${P.l+8}" y="${P.t+16}" style="font-size:12px;font-weight:600;fill:#a33d4e;letter-spacing:.04em">ЖІНОК СТАЄ БІЛЬШЕ</text><text x="${W-P.r-6}" y="${H-P.b-8}" text-anchor="end" style="font-size:12px;font-weight:600;fill:#3a4b86;letter-spacing:.04em">ЖІНОК СТАЄ МЕНШЕ</text>`;
+  s+=`<text x="${(P.l+W-P.r)/2}" y="${H-6}" text-anchor="middle" style="${TX}">частка жінок, 2023</text><text transform="translate(10,${(P.t+H-P.b)/2}) rotate(-90)" text-anchor="middle" style="${TX}">частка жінок, 2026</text>`;
+  D.slice().sort((a,b)=>b[4]-a[4]).forEach((d,k)=>{const c=mixc(d[3]-d[2]),x=X(d[2]),y=Y(d[3]),r=R(d[4]);
+    s+=`<defs><radialGradient id="eg${k}" cx="50%" cy="38%" r="65%"><stop offset="0" stop-color="${c}" stop-opacity=".14"/><stop offset="1" stop-color="${c}" stop-opacity=".7"/></radialGradient></defs><circle data-i="${D.indexOf(d)}" cx="${x}" cy="${y}" r="${r}" fill="url(#eg${k})" stroke="${c}" stroke-width=".8"/>`;
+    for(let j=1;j<4;j++)s+=`<circle cx="${x}" cy="${y+r*.18*j}" r="${r*(1-.2*j)}" fill="none" stroke="${c}" stroke-opacity=".35" stroke-width=".6" pointer-events="none"/>`});
+  const L=D.map((d,i)=>{const r=R(d[4]);const tx=`${d[0]} ${d[2].toFixed(0)}→${d[3].toFixed(0)}%`;const w=tx.length*6.1;
+    let x=X(d[2])+r+5,an='start';if(x+w>W-P.r+(wide?0:10)){x=X(d[2])-r-5;an='end'}
+    if(an==='end'&&x-w<P.l+2){an='start';x=Math.max(P.l+4,X(d[2])-w/2)}
+    return {i,tx,w,x,y:Y(d[3])+4,an}});
+  const bx1=l=>{const x0=l.an==='end'?l.x-l.w:l.x;return [x0,l.y-11,x0+l.w,l.y+3]};
+  const hit=(a,b)=>!(a[2]<b[0]||b[2]<a[0]||a[3]<b[1]||b[3]<a[1]);
+  const circ=D.map(d=>({x:X(d[2]),y:Y(d[3]),r:R(d[4])}));
+  const hitC=(b,c)=>{const nx=Math.max(b[0],Math.min(c.x,b[2])),ny=Math.max(b[1],Math.min(c.y,b[3]));return Math.hypot(nx-c.x,ny-c.y)<c.r+1};
+  const bad=(l,t)=>{const b=bx1(t);return L.some(o=>o!==l&&hit(b,bx1(o)))||circ.some((c,k)=>k!==l.i&&hitC(b,c))};
+  L.forEach(l=>{l.x0=l.x;l.y0=l.y});
+  for(let it=0;it<40;it++){let moved=false;
+    L.forEach(l=>{if(!bad(l,l))return;const d=D[l.i],r=R(d[4]);
+      const flip=l.an==='start'?{...l,an:'end',x:X(d[2])-r-5}:{...l,an:'start',x:X(d[2])+r+5};
+      const cands=[];[-14,14,-28,28,-42,42,-56,56,-70,70,-84,84,-98,98].forEach(dy=>{cands.push({...flip,x:flip.x+(flip.an==='end'?-8:8),y:l.y+dy});cands.push({...l,y:l.y+dy})});
+      cands.unshift(flip);
+      for(const t2 of cands){const b=bx1(t2);if(b[1]<P.t||b[3]>H-P.b||b[0]<P.l)continue;if(!bad(l,t2)){l.x=t2.x;l.y=t2.y;l.an=t2.an;moved=true;break}}});
+    if(!moved)break}
+  L.forEach(l=>{const d=D[l.i];if(Math.abs(l.y-(Y(d[3])+4))>12){const b=bx1(l);const ex=l.an==='start'?b[0]-2:b[2]+2;s+=`<line x1="${X(d[2])}" y1="${Y(d[3])}" x2="${ex}" y2="${l.y-4}" stroke="#9aa3b2" stroke-width=".8"/>`}});
+  L.forEach(l=>{s+=`<text x="${l.x}" y="${l.y}" text-anchor="${l.an}" style="font-size:12px;font-weight:400;fill:var(--ink)">${l.tx}</text>`});
+  let lx,ly;if(wide){lx=W-P.r+24;ly=P.t+8}else{lx=P.l;ly=H}
+  let lg=`<text x="${lx}" y="${ly+8}" style="${TX}">Кількість людей</text>`;
+  [[20000,'20 000'],[5000,'5 000'],[500,'500']].forEach(([n,t])=>{const r=R(n);
+    lg+=`<circle cx="${lx+30}" cy="${ly+80-r}" r="${r}" fill="none" stroke="#8d93a3" stroke-width=".8"/><line x1="${lx+30}" x2="${lx+80}" y1="${ly+80-2*r}" y2="${ly+80-2*r}" stroke="#8d93a3" stroke-width=".6"/><text x="${lx+86}" y="${ly+84-2*r}" style="${TX}">${t}</text>`});
+  const sy=ly+112;lg+=`<text x="${lx}" y="${sy}" style="${TX}">Зміна частки жінок</text>`;
+  [-4,-2,0,2,4].forEach((v,j)=>{lg+=`<circle cx="${lx+8+j*30}" cy="${sy+20}" r="8" fill="${mixc(v)}" fill-opacity=".6" stroke="${mixc(v)}" stroke-width=".8"/>`});
+  lg+=`<text x="${lx}" y="${sy+46}" style="${TX}">менше</text><text x="${lx+128}" y="${sy+46}" text-anchor="end" style="${TX}">більше</text>`;
+  const Ht=wide?H:H+130;
+  box.innerHTML=`<svg viewBox="0 0 ${W} ${Ht}" width="${W}" height="${Ht}" role="img" aria-label="Частка жінок за секторами: 2023 і 2026">`+s+lg+'</svg>';
+  document.querySelectorAll('#eco circle[data-i]').forEach(e=>{const d=D[+e.dataset.i];e.onmousemove=ev=>showTip(ev,`<b>${d[0]}</b><br>2023: ${d[2].toFixed(1)}% · 2026: ${d[3].toFixed(1)}%<br>Зміна: ${(d[3]-d[2]>0?'+':'')+(d[3]-d[2]).toFixed(1)} п.п.<br>Людей: ${fmt(d[4])}`);e.onmouseleave=hide});
+};
+draw();let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{if(document.getElementById('eco').clientWidth)draw()},150)});
+
 })();
 
 /* перемикач ролей */
 const hints={res:'Короткі підписи й один головний висновок на розділ.',dep:'Додаються порівняння з попередніми роками та рекомендації для рішень.',exp:'Показано джерела, методологію та інтервали прогнозу.'};
-document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');document.getElementById('rolehint').textContent=hints[c.dataset.r];document.body.classList.toggle('expert',c.dataset.r!=='res')});
+document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');document.body.classList.toggle('expert',c.dataset.r!=='res')});
 
 }
 /* ---------- навігація ---------- */
@@ -792,7 +810,7 @@ const TABS=[['story','Історія'],['overview','Огляд'],['pop','Нас�
 const nav0=document.getElementById('nav');nav0.innerHTML='<div class="glassbar"></div>';const nav=nav0.firstChild;
 const built={};
 const builders={story:buildStory,overview:buildOverview,pop:buildPop,proj:buildProj,edu:buildEdu,gov:buildGov,soc:buildSoc,fc:buildFc};
-function show(id){TABS.forEach(([k])=>{document.getElementById('s-'+k).classList.toggle('on',k===id)});[...nav.children].forEach(b=>b.classList.toggle('on',b.dataset.k===id));builders[id]();history.replaceState(null,'','#'+id)}
+function show(id){TABS.forEach(([k])=>{document.getElementById('s-'+k).classList.toggle('on',k===id)});[...nav.children].forEach(b=>b.classList.toggle('on',b.dataset.k===id));builders[id]();try{history.replaceState(null,'','#'+id)}catch(e){}}
 TABS.forEach(([k,l])=>{const b=document.createElement('button');b.textContent=l;b.dataset.k=k;b.onclick=()=>show(k);nav.appendChild(b)});
 const sel=document.getElementById('fcInd');Object.entries(IND).forEach(([k,v])=>sel.insertAdjacentHTML('beforeend',`<option value="${k}">${v.name}</option>`));
 ['fcInd','fcMethod','fcH','fcAdj','fcPhi','fcBand','fcFit'].forEach(i=>document.getElementById(i).addEventListener('input',buildFc));
