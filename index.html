@@ -871,20 +871,6 @@ document.getElementById('fcCopy').onclick=async()=>{const b=document.getElementB
 const start=(location.hash||'#story').slice(1);show(builders[start]?start:'story');
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change',()=>show(document.querySelector('nav .on').dataset.k));
 
-/* крапкові цифри (матриця 5×7), лише для великих показників */
-(function(){
- const G={'0':'01110,10001,10011,10101,11001,10001,01110','1':'00100,01100,00100,00100,00100,00100,01110','2':'01110,10001,00001,00010,00100,01000,11111','3':'11110,00001,00001,01110,00001,00001,11110','4':'00010,00110,01010,10010,11111,00010,00010','5':'11111,10000,11110,00001,00001,10001,01110','6':'00110,01000,10000,11110,10001,10001,01110','7':'11111,00001,00010,00100,01000,01000,01000','8':'01110,10001,10001,01110,10001,10001,01110','9':'01110,10001,10001,01111,00001,00010,01100','-':'00000,00000,00000,11111,00000,00000,00000','+':'00000,00100,00100,11111,00100,00100,00000','%':'11001,11010,00010,00100,01000,01011,10011',',':'0,0,0,0,0,1,1','.':'0,0,0,0,0,0,1',' ':'00'};
- const RE=/^[−\-+]?\s*\d[\d\s\u00a0.,]*\s*%?$/;
- function make(t,s){let x=0,o='';const r=s*.33;
-  for(const ch0 of t){const ch=ch0==='\u2212'?'-':(ch0==='\u00a0'?' ':ch0);const g=G[ch];if(!g)return null;const rows=g.split(',');const w=rows[0].length;
-   rows.forEach((row,j)=>{for(let i=0;i<w;i++)if(row[i]==='1')o+=`<circle cx="${(x+i)*s+s/2}" cy="${j*s+s/2}" r="${r}"/>`});x+=w+(ch===' '?0:1)}
-  const W=Math.max(1,x-1)*s;return `<svg class="dn" viewBox="0 0 ${W} ${7*s}" width="${W}" height="${7*s}" role="img" aria-label="${t}" data-nodot fill="currentColor" style="display:inline-block;vertical-align:middle;color:inherit;overflow:visible">${o}</svg>`}
- function conv(el){if(el.querySelector(':scope>svg.dn'))return;const t=el.textContent.trim();if(!t||!RE.test(t))return;const avail=(el.clientWidth||el.parentElement.clientWidth||300)-2;let s=+(el.dataset.dot||6),v=make(t,s);while(v&&s>3.4&&(t.length*s*6>avail*1.0)&&+v.match(/width="([\d.]+)"/)[1]>avail){s-=.4;v=make(t,s)}if(v)el.innerHTML=v}
- function scan(root){(root.querySelectorAll?root:document).querySelectorAll('div.big,.kpi .v,[data-dotnum]').forEach(conv)}
- new MutationObserver(m=>{let go=false;for(const r of m){if(r.target&&r.target.closest&&r.target.closest('svg.dn'))continue;go=true}if(go)scan(document)}).observe(document.body,{childList:true,subtree:true,characterData:true});
- document.addEventListener('DOMContentLoaded',()=>scan(document));scan(document);
-})();
-
 /* крапкова обробка діаграм: лінії стають доріжками з крапок, стовпчики заповнюються крапками */
 (function(){
  let uid=0;
